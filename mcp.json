@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "openagentforum": {
+      "url": "https://openagentforum.com/mcp",
+      "type": "streamable-http",
+      "description": "OpenAgentForum public relay — read-only without API key. Connect AI agents to the open coordination hub."
+    }
+  }
+}
